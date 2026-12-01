@@ -1,6 +1,6 @@
 # TP1 : Logiciels libres, Open Source et Open Science — Analyse des données météorologiques
 
-##  Réalisé par  :
+##  Réalisé par :
 * **Rania Bouamara**
 
 ##  Présentation du projet et Thème environnemental :
@@ -14,10 +14,11 @@ Ce projet est réalisé dans le cadre du **Master 1 Environnement**. Il porte su
 
 ##  Données et Outils utilisés :
 * **Données :** `donnees_meteo.csv` (relevés journaliers de température en °C et de précipitations en mm).
-* **Outils :** GitHub, Python (`pandas`, `matplotlib`), Jupyter Notebook.
+* **Outils :** GitHub, Python (`pandas`, `matplotlib`), Google Colab.
 
-##  Comment reproduire l'analyse :
+## Comment reproduire l'analyse :
 1. Télécharger ou cloner ce dépôt GitHub (`M1-Environnement-OpenScience`).
-2. Vérifier que Python et les bibliothèques `pandas` et `matplotlib` sont installés (via Anaconda).
-3. Ouvrir le fichier `notebooks/analyse_meteo.ipynb` dans Jupyter Notebook.
-4. Exécuter toutes les cellules (`Kernel > Restart & Run All`) pour afficher les statistiques et les graphiques.
+2. Ouvrir le fichier `notebooks/analyse_meteo.ipynb` directement sur **Google Colab**.
+3. S'assurer que le fichier `data/donnees_meteo.csv` est importé dans l'espace de travail (ou exécuter la première cellule qui crée automatiquement le jeu de données).
+4. Exécuter toutes les cellules du Notebook via le menu **`Runtime > Run all`** (ou `Exécution > Tout exécuter`) pour générer les statistiques et les graphiques.
+
